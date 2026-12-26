@@ -9,7 +9,7 @@ Type a GitHub username to see the profile, top repositories and a language chart
 - Shareable links, such as `index.html#octocat`
 
 ## Run it
-Open `index.html` in a browser. No build, install or API token.
+Open `[index.html](https://prash727.github.io/AscentLabs_DevCard/)` in a browser. No build, install or API token.
 Tests (Node.js 18+): `node test.js`
 
 ## Limits
