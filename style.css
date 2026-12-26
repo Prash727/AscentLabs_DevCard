@@ -1,0 +1,29 @@
+:root{--bg:#e9edf5;--card:#fff;--ink:#17153b;--line:#d5d9e8;--accent:#4b36c9;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#100f24;--card:#1b1a38;--ink:#eeedfb;--line:#35335c;--accent:#a99bff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:640px;margin:auto;padding:32px 16px}
+h1{font:800 2.8rem/1 "Trebuchet MS",sans-serif;margin:0 0 16px}
+h2{font-size:1.2rem;margin:28px 0 8px}
+a{color:var(--accent)}
+form{display:flex;flex-wrap:wrap;gap:8px}
+input,button{font:inherit;padding:10px 14px;border-radius:8px;border:2px solid var(--ink)}
+input{flex:1;min-width:200px;background:var(--card);color:var(--ink)}
+button{background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#status.error{border-left:4px solid #d93a4b;padding:8px 12px;background:var(--card)}
+#status.loading::before{content:"";display:inline-block;width:1em;height:1em;margin-right:8px;vertical-align:-2px;border:2px solid var(--accent);border-right-color:transparent;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+article{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:20px;box-shadow:8px 8px 0 var(--accent)}
+.profile{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.profile img{width:96px;height:96px;border-radius:50%}
+.profile h2{margin:0;font-size:1.6rem}
+.stats{display:flex;flex-wrap:wrap;gap:24px;padding:12px 0;border-block:1px solid var(--line)}
+.stats b{display:block;font-size:1.5rem}
+ul{list-style:none;padding:0;margin:0}
+li{padding:10px 0;border-bottom:1px solid var(--line)}
+li p{margin:2px 0}
+.bar{display:grid;grid-template-columns:minmax(80px,120px) 1fr auto;gap:8px;align-items:center;border:0;padding:3px 0}
+.bar span:nth-child(2){height:12px;border-radius:6px;background:var(--accent)}
+[hidden]{display:none!important}
